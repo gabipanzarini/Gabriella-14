@@ -1,20 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A água virtual</title>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=, initial-scale=1.0">
+        <title>Água virtual</title>
+        <style> 
+        header{
+            background-color: rgba(0, 247, 255, 0.815);
+            color: black;
+            text-align: center;
+            margin: 0 auto
+        }
+header{
+    max-width: 800px;
+    border: 5px solid #1ac03e;
+    padding: 16px;
+}
+        main{
+        background-color: #FFFF;
+        color: rgba(0, 255, 38, 0.828)
+        }
+        main{
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            display: flex;
+        }
+        img{
+            width: 80px;
+            height: 80px;
+        }
+        artigo-autor{
+            font-weight: bold;
+        }
+    </style>
 </head>
-<body> 
-    <header> 
-    <h1>Gota invsivel</h1>
-    <p>Este site servia para enterdemos mais a fundo o que é a água que consumimos sem ver</p>
- </header>
- <main>
-
-     <h2>Você sabe oque é a água virtual?</h2>
-     <p>A água virtual é a água usada para fazer um ptoduto, mas que vocẽ não comsegue ver quando vai comprar.
-         por exemplo,você bebe cerca de 2 litros de água por dia. Porem, gasta milhares de litros de água de forma "invisivel" todos os dias para sas roupas e alimentos.</p>
+<body>
+    <header>  
+        <h1>Gota invisivel</h1>
+        <p>este site servira para entendermos mais a fundo o que é a água que consumimos sem ver</p>
+    </header>
+    <main>
+        <img src="imagem-aero.png" alt="imagem-aero.png">
+        <div>
+            <p classe="artigo-autor">por: emilly</p>
+            <p>escrevemos depois</p>
+            <button> 💕 <span>0</span></button>
+        </div>
         </main>
-</body>
-</html>
+        <body>
+            <script>
+                const botao = document.querySelector("button");
+                botao.addEventListener("click", botaoClicado);
+
+                function botaoClicado(){
+                    console.log ("fui clicado");
+                    let texto = botao.querySelector("span");
+                    texto.textContent++;
+                }
+
+            </script>
+<html>
